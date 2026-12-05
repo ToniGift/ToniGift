@@ -2,9 +2,11 @@
 
 **OT/ICS Engineer · Software Engineer**
 
-I build tools for industrial security, monitoring, and automation, alongside web
-applications and embedded projects. My hands-on experience spans PLC, SCADA, HMI,
-DCS, and RTU environments.
+I'm an OT/ICS engineer. I secure industrial systems and build web applications,
+monitoring tools, and automation software.
+
+My hands-on experience spans PLC, SCADA, HMI, DCS, and RTU environments. I also
+develop embedded systems and Industrial IoT projects.
 
 ## Skills
 
@@ -16,19 +18,30 @@ DCS, and RTU environments.
   <picture><img alt="MicroPython" height="28" src="https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&amp;logo=python&amp;logoColor=white"></picture>
 </p>
 
-**Web and mobile:** FastAPI, React Native, MySQL, SQLite
+### OT/ICS security
 
-**Industrial protocols:** Modbus, OPC UA, EtherNet/IP, DNP3, PROFINET, MQTT
+- **Industrial systems:** PLC, SCADA, HMI, DCS, RTU.
+- **Networking and analysis:** Nmap, Wireshark, network discovery, packet analysis, and segmentation.
+- **Protocols:** Modbus, OPC UA, EtherNet/IP, DNP3, PROFINET, MQTT.
+- **Systems:** Linux, command-line tools, and troubleshooting.
 
-**OT networking and security:** Nmap, Wireshark, network discovery, packet analysis, and segmentation
+### Web & application development
 
-**Systems:** Linux, command-line tools, and troubleshooting
+- **Backend:** PHP, Python, FastAPI.
+- **Frontend:** JavaScript, TypeScript.
+- **Databases:** MySQL, SQLite.
+- **Mobile:** React Native.
 
-**Embedded:** ESP32, Raspberry Pi, NFC, Node-RED
+### Embedded & Industrial IoT
+
+- **Hardware:** ESP32, Raspberry Pi, Raspberry Pi Pico W, NFC.
+- **Programming and integration:** MicroPython, MQTT, Node-RED.
 
 ## Featured projects
 
 ### [SentinelOT Platform](https://github.com/ToniGift/sentinelOT-platform)
+
+**OT security & simulation**
 
 A responsive 3D OT security simulation with AI-assisted alert triage, network
 segmentation, and alarm-limit validation. Built with Python, FastAPI, JavaScript,
@@ -36,11 +49,15 @@ and three.js. The plant and its traffic are simulated.
 
 ### [Vision Inspection Station](https://github.com/ToniGift/Vision-Inspection-Station) — in progress
 
+**Industrial vision & automation**
+
 Python/OpenCV inspection of simulated components for missing fasteners, with
 annotated images and PASS/FAIL/ERROR results. OPC UA, MQTT, InfluxDB, and Grafana
 integrations are planned.
 
 ### [Lakeside Haven Hotel](https://github.com/ToniGift/Lakeside_Haven_Hotel)
+
+**Web application development**
 
 A PHP/MySQL hotel booking website with room availability, user bookings, and an
 admin CMS. It integrates with Mini CRM for customer and booking records.
