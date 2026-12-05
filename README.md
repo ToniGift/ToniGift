@@ -1,84 +1,92 @@
 # Hi, I'm ToniGift 👋
 
-<div align="center">
+**OT/ICS Engineer · Software Engineer**
+
+I build software for industrial security, monitoring, and automation. My work
+connects OT systems with practical tools that help people understand alerts,
+investigate problems, and make informed decisions.
+
+I have hands-on experience across PLC, SCADA, HMI, DCS, and RTU environments.
+I also develop security tools, web applications, data pipelines, and embedded
+projects, with an interest in Industrial IoT and manufacturing systems.
+
+## Languages and development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=python&logoColor=white)
 
-</div>
+| Technology | Focus |
+|---|---|
+| **Python** | Security tooling, automation, telemetry processing, and analysis |
+| **PHP** | Web development and backend application logic |
+| **Java** | Applications and backend development |
+| **JavaScript / TypeScript** | Interactive web applications and developer tools |
+| **React Native** | Cross-platform mobile applications |
+| **MicroPython** | Embedded projects and device-level programming |
 
-OT/ICS Engineer and Software Engineer. I build practical tools and secure the systems that keep industrial operations running.
+## Featured project: SentinelOT Platform
 
-I’ve worked hands-on across PLC, SCADA, HMI, DCS, and RTU environments, with a focus on OT security monitoring, security automation, and building tools that help people understand and respond to industrial security issues.
+### [SentinelOT Platform](https://github.com/ToniGift/sentinelOT-platform)
 
-## 🔧 Featured Projects
+An OT security and alarm-validation prototype built around a simulated packaging
+plant. It connects industrial alerts with network zones, equipment, and process
+conditions through an interactive 3D interface.
 
-- **[sentinelOT](https://github.com/ToniGift/sentinelOT)**: AI-assisted OT/ICS alert triage built to reduce noise and support faster decision-making.
-- **[ot-lab](https://github.com/ToniGift/ot-lab)**: a gamified ICS/OT training environment for practical learning and experimentation.
-- **[ICS-Security-Tools](https://github.com/ToniGift/ICS-Security-Tools)**: a curated collection of resources for exploring ICS security.
-- **[Mandate](https://github.com/ToniGift/Mandate)**: policy gateway and AI-focused security project with practical governance logic.
-- **[AlarmOps](https://github.com/ToniGift/AlarmOps)**: industrial alert simulation and operations-focused project.
+- Simulated attacks and firewall-path visualization across Purdue network levels.
+- AI-assisted alert triage with code validation and MITRE ATT&CK for ICS mapping.
+- AlarmOps checks for alarm-limit changes that would hide generated faults.
+- Recorded scenarios with original alert details and color-coded verdicts.
+- A responsive interface for desktop, tablet, and phone screens.
 
-## 💻 Software Development
+**Built with:** Python, FastAPI, JavaScript, three.js, SQLite, and the AlarmOps library.
 
-I build software across security tooling, automation, and embedded systems:
+The plant and its traffic are simulated. The project supports human review and
+does not issue commands to real industrial equipment.
 
-- **Python**: security tools, automation, data pipelines, and analysis
-- **Java**: application logic and backend development
-- **JavaScript / TypeScript**: web applications and tooling
-- **React Native**: cross-platform mobile apps
-- **C++ / MicroPython**: embedded systems and device-level code
+## Currently building: MQTT telemetry pipeline
 
-## 🧪 Lab & Practice
+**MQTT-to-InfluxDB Telemetry Pipeline with Anomaly Detection — in progress**
 
-I learn by building and testing in a hands-on lab environment. My OT/ICS work focuses on:
+I'm working on an Industrial IoT project focused on collecting machine telemetry,
+storing time-series data, and identifying unusual operating conditions.
 
-- Industrial protocols such as **Modbus, OPC-UA, EtherNet/IP, DNP3, and PROFINET**
-- OT network monitoring and detection
-- Attack and defense scenarios in a safe, controlled environment
-- Security testing and detection engineering in simulated industrial systems
+The planned scope includes:
 
-## 🧭 Areas of Interest
+- Publishing simulated sensor readings through MQTT.
+- Collecting and storing telemetry in InfluxDB.
+- Visualizing measurements and station health in Grafana.
+- Detecting spikes, gradual drift, stuck sensors, and missing telemetry.
+- Applying broker authentication and topic access controls.
 
-- OT/ICS security
-- Industrial cybersecurity
-- Security monitoring & detection
-- Security automation
-- Software engineering
-- Embedded systems
+**Planned stack:** Python, MQTT, Mosquitto, Telegraf, InfluxDB, Grafana, and Docker Compose.
 
-## 🛠️ Tech & Tools
+## Other projects
 
-**Languages & frameworks:** Python · Java · JavaScript · TypeScript · React Native · C++ · MicroPython  
-**OT/ICS:** Modbus · OPC-UA · EtherNet/IP · DNP3 · PROFINET  
-**Security & monitoring:** SIEM workflows · alert triage · detection engineering  
-**Embedded & IoT:** ESP32 · Raspberry Pi · MQTT · NFC
+| Project | Focus |
+|---|---|
+| [ot-lab](https://github.com/ToniGift/ot-lab) | A gamified ICS/OT training environment for practical learning and experimentation |
+| [AlarmOps](https://github.com/ToniGift/AlarmOps) | Alarm-limit validation through replay of labeled sensor data |
+| [ICS-Security-Tools](https://github.com/ToniGift/ICS-Security-Tools) | Resources and tools for exploring industrial cybersecurity |
+| [Mandate](https://github.com/ToniGift/Mandate) | A policy gateway and AI-focused security project with governance logic |
 
-## 🌱 Currently
+## OT/ICS and lab practice
 
-Building and improving OT security tooling, working on industrial security automation, and learning through hands-on projects and lab-based experimentation.
+My interests and lab work cover:
 
-## 📫 Connect
+- **Industrial systems:** PLC, SCADA, HMI, DCS, and RTU environments.
+- **Communication protocols:** Modbus, OPC UA, EtherNet/IP, DNP3, PROFINET, and MQTT.
+- **OT security:** network monitoring, alert triage, detection engineering, and segmentation.
+- **Industrial IoT:** telemetry pipelines, time-series storage, and condition monitoring.
+- **Embedded platforms:** ESP32, Raspberry Pi, MicroPython, and NFC projects.
+
+I use controlled simulations and lab environments to test ideas, document
+behavior, and distinguish implemented features from planned work.
+
+## Connect
 
 - [GitHub](https://github.com/ToniGift)
-- [LinkedIn](#)
 - [Email](mailto:anthonygift2019@gmail.com)
-
-<!--
-**ToniGift/ToniGift** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
