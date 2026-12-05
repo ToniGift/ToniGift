@@ -8,11 +8,21 @@ DCS, and RTU environments.
 
 ## Skills
 
-`Python` · `PHP` · `JavaScript` · `TypeScript` · `MicroPython`
+<p>
+  <picture><img alt="Python" height="28" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"></picture>
+  <picture><img alt="PHP" height="28" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white"></picture>
+  <picture><img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"></picture>
+  <picture><img alt="TypeScript" height="28" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"></picture>
+  <picture><img alt="MicroPython" height="28" src="https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&amp;logo=python&amp;logoColor=white"></picture>
+</p>
 
 **Web and mobile:** FastAPI, React Native, MySQL, SQLite
 
 **Industrial protocols:** Modbus, OPC UA, EtherNet/IP, DNP3, PROFINET, MQTT
+
+**OT networking and security:** Nmap, Wireshark, network discovery, packet analysis, and segmentation
+
+**Systems:** Linux, command-line tools, and troubleshooting
 
 **Embedded:** ESP32, Raspberry Pi, NFC, Node-RED
 
