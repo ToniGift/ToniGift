@@ -1,6 +1,6 @@
 # Hi, I'm ToniGift 👋
 
-**OT/ICS Engineer · Software Engineer**
+**OT/ICS Engineer · Control Systems & Automation Engineer · Software Engineer**
 
 I'm an OT/ICS engineer. I secure industrial systems and build web applications,
 monitoring tools, and automation software.
