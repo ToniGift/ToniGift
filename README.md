@@ -35,6 +35,8 @@ Hands-on learning, controlled attack and defense exercises, security testing, an
 
 [Mandate](https://github.com/ToniGift/Mandate) — a policy gateway for AI-initiated PayPal sandbox payments, with ALLOW, HOLD, and BLOCK decisions and human approval.
 
+[Lakeside Haven Hotel](https://github.com/ToniGift/Lakeside_Haven_Hotel) — hotel website with rooms, booking flow and admin pages.
+
 ## Contact
 
 [Email](mailto:anthonygift2019@gmail.com)
