@@ -18,6 +18,7 @@ I build practical security labs and software that make industrial systems easier
 | Project | What it demonstrates |
 |---|---|
 | [SentinelOT Platform](https://github.com/ToniGift/sentinelOT-platform) · [Live demo](https://sentinelot-platform-site.vercel.app/) | A 3D simulated plant that traces unauthorised PLC writes and supports operator alarm decisions. |
+| [AlarmOps](https://github.com/ToniGift/AlarmOps) · [Live page](https://alarmops-7150310775.europe-west1.run.app) | Measures simulated alarm-limit changes, blocks unsafe changes, and keeps a human in the final approval step. |
 | [ESP32 NFC & Keypad Access Control](https://github.com/ToniGift/keyPad-NFC-to-ESP32-to-Raspberry_Pi_Pico-Display) | Embedded access control using NFC, keypad input, MQTT, and Node-RED. |
 | [Vision Inspection Station](https://github.com/ToniGift/Vision-Inspection-Station) | OpenCV industrial inspection with PASS/FAIL/ERROR evidence. |
 | [Windows Server AD Lab](https://github.com/ToniGift/windows-server-ad-lab) | Active Directory, GPO, auditing, and hardening. |
@@ -32,6 +33,8 @@ Hands-on learning, controlled attack and defense exercises, security testing, an
 
 [Pacevori](https://pacevori.vercel.app/) — try the live site. I treat software as evidence of practical engineering inside my OT work, not as a separate headline.
 
+[Mandate](https://github.com/ToniGift/Mandate) — a policy gateway for AI-initiated PayPal sandbox payments, with ALLOW, HOLD, and BLOCK decisions and human approval.
+
 ## Contact
 
-[anthonygift2019@gmail.com](mailto:anthonygift2019@gmail.com)
+[Email](mailto:anthonygift2019@gmail.com)
